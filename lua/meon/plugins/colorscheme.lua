@@ -28,7 +28,7 @@ return {
 				["@lsp.type.parameter"] = { fg = "$dark_yellow" },
 				["@lsp.type.interface"] = { fg = "$orange" },
 				["@lsp.type.function"] = { fg = "$blue" },
-				-- Extra LSP semantic-token groups so jdtls (Java) matches roslyn (C#)
+				-- Extra LSP semantic-token groups
 				["@lsp.type.class"] = { fg = "$yellow" },
 				["@lsp.type.enum"] = { fg = "$yellow" },
 				["@lsp.type.struct"] = { fg = "$yellow" },
@@ -57,7 +57,6 @@ return {
 				["@function.call"] = { fg = "$blue" },
 				["@function.method.call"] = { fg = "$blue" },
 				["@attribute"] = { fg = "$red" },
-				["@attribute.java"] = { fg = "$cyan" },
 				["@function.call.python"] = { fg = "$blue" },
 				["@function.method.call.python"] = { fg = "$blue" },
 				["@function.python"] = { fg = "$blue" },
